@@ -1,0 +1,37 @@
+{
+  "project": "The Eternal Vow \u2014 Victorian Wedding Invitation",
+  "style": "Victorian Romanticism / Pre-Raphaelite-inspired oil painting",
+  "layers": [
+    {
+      "order": 1,
+      "file": "01_main_garden_background.png",
+      "role": "static painted backdrop; suitable for depth-map/2.5D treatment"
+    },
+    {
+      "order": 2,
+      "file": "02_full_visual_reference_board.png",
+      "role": "visual reference board only; not a separated transparent asset atlas"
+    },
+    {
+      "order": 3,
+      "file": "03_editable_victorian_ornate_frame.svg",
+      "role": "editable central oval frame"
+    },
+    {
+      "order": 4,
+      "file": "04_editable_gold_divider.svg",
+      "role": "editable horizontal divider"
+    },
+    {
+      "order": 5,
+      "file": "05_editable_rococo_corner.svg",
+      "role": "editable corner flourish"
+    }
+  ],
+  "recommended_motion": {
+    "background": "slow parallax; subtle depth-map displacement",
+    "ornate_frame": "opacity + scale-in on scroll",
+    "divider": "draw-on SVG stroke animation",
+    "foreground_roses": "slow separate parallax layer once clean cutouts are prepared"
+  }
+}
